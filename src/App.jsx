@@ -10,7 +10,7 @@ import { ToastContainer } from 'react-toastify'
 
 const getModels=async()=>{
 
-  const res = await fetch("/assets/models.json")
+  const res = await fetch("./assets/models.json")
   return res.json();
 }
 
